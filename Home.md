@@ -10,3 +10,38 @@ Welcome to the digital-asset-trade-service-sample wiki!
 ## SmartContract
 
 ### Solidity
+
+
+--------------[ Backup Statistics ]--------------
+
+StartTime 1523843483.03 (Mon Apr 16 01:51:23 2018)
+
+EndTime 1523843506.59 (Mon Apr 16 01:51:46 2018)
+
+ElapsedTime 23.56 (23.56 seconds)
+
+SourceFiles 3551
+
+SourceFileSize 203517052 (194 MB)
+
+NewFiles 2041
+
+NewFileSize 90547744 (86.4 MB)
+
+DeletedFiles 1
+
+ChangedFiles 6
+
+ChangedFileSize 5725 (5.59 KB)
+
+ChangedDeltaSize 0 (0 bytes)
+
+DeltaEntries 2048
+
+RawDeltaSize 88222158 (84.1 MB)
+
+TotalDestinationSizeChange 61249021 (58.4 MB)
+
+Errors 0
+
+------------------------------------------------
